@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Word Counter — Text Tools</title>
+  <link rel="icon" href="/images/favicon.png">
+  <link rel="stylesheet" href="/css/style.css">
+  <meta name="description" content="Word counter and reading time estimator.">
+  <style>
+/* QUICK FORCE STYLES — paste in page head to test immediately */
+main.container { display:flex; justify-content:center; padding:32px 20px; }
+.tool-card.large { width:100%; max-width:620px; margin:10px; padding:22px; border-radius:12px; background:#fff; box-shadow:0 14px 40px rgba(2,6,23,0.06); border:1px solid rgba(15,23,42,0.04); }
+.tool-card.large textarea#textInput { width:100%; min-height:220px; padding:14px; font-size:15px; line-height:1.6; border-radius:10px; border:1px solid #e6edf3; resize:vertical; font-family:Inter, system-ui, Arial; color:#0f172a; word-break:break-word; }
+.tool-actions { display:flex; gap:12px; margin-top:12px; }
+button.cta { background:#2563eb; color:#fff; padding:10px 18px; border-radius:10px; border:none; box-shadow:0 10px 20px rgba(37,99,235,0.16); cursor:pointer; }
+button.outline { background:#fff; border:1px solid #e6edf3; padding:10px 14px; border-radius:10px; cursor:pointer; }
+#result { margin-top:16px; padding:16px; background:#f8fafc; border-radius:10px; border:1px solid rgba(14,165,233,0.04); text-align:center; font-size:16px; color:#0f172a; }
+#resultAd { margin-top:16px; padding:14px; background:#fff; border-radius:10px; border:1px dashed #e6edf3; color:#6b7280; text-align:center; }
+@media (max-width:720px) { .tool-card.large { max-width:94%; padding:16px; } }
+</style>
+
+</head>
+<body>
+  <header class="site-header">
+    <div class="container flex">
+      <a class="logo" href="/"><img src="/images/logo.png" alt="PixelProTools" height="32"></a>
+      <nav class="nav">
+        <a href="/index.html">Home</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1>Word Counter</h1>
+
+    <div class="tool-card large">
+      <textarea id="textInput" placeholder="Paste your text here..." rows="12" style="width:100%"></textarea>
+
+      <div class="tool-actions" style="margin-top:12px;">
+        <button id="countBtn" class="cta">Count</button>
+        <button id="clearBtn" class="outline">Clear</button>
+      </div>
+
+      <div id="result" style="margin-top:12px; padding:12px; background:#fff; border-radius:8px;">
+        <div>Words: <span id="words">0</span></div>
+        <div>Characters: <span id="chars">0</span></div>
+        <div>Estimated reading time: <span id="time">0 min</span></div>
+      </div>
+
+      <!-- ad: show after action -->
+      <div id="resultAd" style="margin-top:12px;"></div>
+    </div>
+  </main>
+
+<script src="/js/texttools.js" defer></script>
+</body>
+</html>

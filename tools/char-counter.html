@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Character Counter — Text Tools</title>
+<link rel="icon" href="/images/favicon.png">
+<link rel="stylesheet" href="/css/style.css">
+<meta name="description" content="Character counter — counts characters, with/without spaces.">
+</head>
+<body>
+<header class="site-header"><div class="container flex"><a class="logo" href="/"><img src="/images/logo.png" alt="PixelProTools" height="32"></a><nav class="nav"><a href="/index.html">Home</a></nav></div></header>
+<main class="container">
+  <h1>Character Counter</h1>
+  <div class="tool-card large">
+    <textarea id="charText" placeholder="Paste text here..." rows="10"></textarea>
+    <div class="tool-actions">
+      <button id="charCountBtn" class="cta">Count</button>
+      <button id="charClearBtn" class="outline">Clear</button>
+    </div>
+
+    <div id="charResult" style="margin-top:14px;padding:12px;background:#f8fafc;border-radius:10px;text-align:center;">
+      <div>Characters (with spaces): <strong id="charsWith">0</strong></div>
+      <div>Characters (no spaces): <strong id="charsNo">0</strong></div>
+    </div>
+    <div id="charAd" style="margin-top:12px"></div>
+  </div>
+</main>
+
+<script src="/js/texttools.js" defer></script>
+</body>
+</html>

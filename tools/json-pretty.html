@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>JSON Pretty / Minify — Text Tools</title>
+<link rel="icon" href="/images/favicon.png">
+<link rel="stylesheet" href="/css/style.css">
+<meta name="description" content="Pretty print JSON or minify JSON.">
+</head>
+<body>
+<header class="site-header"><div class="container flex"><a class="logo" href="/"><img src="/images/logo.png" alt="PixelProTools" height="32"></a><nav class="nav"><a href="/index.html">Home</a></nav></div></header>
+<main class="container">
+  <h1>JSON Pretty / Minify</h1>
+  <div class="tool-card large">
+    <textarea id="jsonText" rows="10" placeholder='Paste {"json":"here"}'></textarea>
+    <div class="tool-actions">
+      <button id="jsonPretty" class="cta">Pretty</button>
+      <button id="jsonMin" class="outline">Minify</button>
+      <button id="jsonCopy" class="outline">Copy</button>
+    </div>
+    <div id="jsonAd" style="margin-top:12px"></div>
+  </div>
+</main>
+
+<script src="/js/texttools.js" defer></script>
+</body>
+</html>

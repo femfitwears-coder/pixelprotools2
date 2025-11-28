@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Lorem Ipsum Generator — Text Tools</title>
+<link rel="icon" href="/images/favicon.png">
+<link rel="stylesheet" href="/css/style.css">
+<meta name="description" content="Generate lorem ipsum placeholder text.">
+</head>
+<body>
+<header class="site-header"><div class="container flex"><a class="logo" href="/"><img src="/images/logo.png" alt="PixelProTools" height="32"></a><nav class="nav"><a href="/index.html">Home</a></nav></div></header>
+<main class="container">
+  <h1>Lorem Ipsum Generator</h1>
+  <div class="tool-card large">
+    <label>Paragraphs: <input id="loremCount" type="number" value="3" min="1" max="50" style="width:80px;padding:6px;border-radius:6px;border:1px solid #e6edf3"></label>
+    <div style="margin-top:12px;">
+      <button id="genLorem" class="cta">Generate</button>
+      <button id="copyLorem" class="outline">Copy</button>
+    </div>
+
+    <div style="margin-top:14px;">
+      <textarea id="loremOutput" rows="8" style="width:100%;padding:12px;border-radius:8px;border:1px solid #e6edf3"></textarea>
+    </div>
+
+    <div id="loremAd" style="margin-top:12px"></div>
+  </div>
+</main>
+
+<script src="/js/texttools.js" defer></script>
+</body>
+</html>

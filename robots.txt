@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://pixelprotools.vercel.app/sitemap.xml

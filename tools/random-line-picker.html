@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Random Line Picker — Text Tools</title>
+<link rel="icon" href="/images/favicon.png">
+<link rel="stylesheet" href="/css/style.css">
+<meta name="description" content="Pick a random line from a list.">
+</head>
+<body>
+<header class="site-header"><div class="container flex"><a class="logo" href="/"><img src="/images/logo.png" alt="PixelProTools" height="32"></a><nav class="nav"><a href="/index.html">Home</a></nav></div></header>
+<main class="container">
+  <h1>Random Line Picker</h1>
+  <div class="tool-card large">
+    <textarea id="linesText" rows="10" placeholder="Enter items, one per line"></textarea>
+    <div class="tool-actions">
+      <button id="pickBtn" class="cta">Pick</button>
+      <button id="pickClear" class="outline">Clear</button>
+    </div>
+
+    <div id="picked" style="margin-top:12px;padding:12px;background:#f8fafc;border-radius:10px;text-align:center;font-weight:600;"></div>
+    <div id="pickAd" style="margin-top:12px"></div>
+  </div>
+</main>
+
+<script src="/js/texttools.js" defer></script>
+</body>
+</html>

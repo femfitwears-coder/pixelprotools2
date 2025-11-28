@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Case Converter — Text Tools</title>
+<link rel="icon" href="/images/favicon.png">
+<link rel="stylesheet" href="/css/style.css">
+<meta name="description" content="Convert text to UPPER, lower, Title Case or Sentence case.">
+</head>
+<body>
+<header class="site-header"><div class="container flex"><a class="logo" href="/"><img src="/images/logo.png" alt="PixelProTools" height="32"></a><nav class="nav"><a href="/index.html">Home</a></nav></div></header>
+<main class="container">
+  <h1>Case Converter</h1>
+  <div class="tool-card large">
+    <textarea id="caseText" placeholder="Type or paste text here..." rows="10"></textarea>
+
+    <div class="tool-actions">
+      <button data-action="upper" class="cta case-btn">UPPERCASE</button>
+      <button data-action="lower" class="outline case-btn">lowercase</button>
+      <button data-action="title" class="outline case-btn">Title Case</button>
+      <button data-action="sentence" class="outline case-btn">Sentence case</button>
+      <button id="copyCase" class="outline">Copy</button>
+    </div>
+
+    <div id="caseAd" style="margin-top:12px"></div>
+  </div>
+</main>
+
+<script src="/js/texttools.js" defer></script>
+</body>
+</html>
